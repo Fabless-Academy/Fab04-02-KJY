@@ -1,14 +1,23 @@
-# Fab04-02-KJY 팹리스 점프업 4기 김준이 repo 입니다. 
+# 김준이 | 팹리스 점프업 일경험 프로그램 4기
 
-## 소개 페이지입니다.  
+전자공학 전공 (2027년 2월 졸업예정)  
+희망 직무: HW 개발 / 임베디드 SW 개발
 
-### 챕리스 일경험 4기
-- [repo link](https://github.com/Fabless-Academy/Fab04-02-KJY)
-- [텔레칩스](https://github.com/Fabless-Academy/Fab04-02-KJY/blob/main/telechips.md)
-- 두번째
-  - 하위 첫번째
+## 프로젝트
 
-### 테스트 2
-1. 테스트 1
-2. 테스트2
-   - 하위 테스트
+| 프로젝트 | 담당 | 주요 결과 |
+|---|---|---|
+| [넥스트칩 APACHE6 ADAS 앱](nextchip.md) | 차량 추적·궤적 예측·BEV 미니맵 | 차종 판정 뒤바뀜 93% 감소, 프레임 36 ms 유지 |
+| [텔레칩스 자율주행 제어 시스템](telechips.md) | 거리 기반 속도 제어, LCD·LED 제어 | 앞차 거리 비율에 따른 감속·정지 |
+
+## 보유 기술
+
+- 보드: 넥스트칩 APACHE6, 텔레칩스 D3-G·AI-G·VCP
+- 개발 환경: C, Python, Linux, Makefile, 크로스 컴파일, NFS
+- MCU 실습: FreeRTOS, GPIO, ADC, PWM, I2C, SPI, CAN
+- 인식 결과 활용: ByteTrack, 칼만 필터, BEV 변환
+
+## 그 외 프로젝트
+
+- 머신러닝 기반 스마트 깔창 (2026, 4인 팀, 하드웨어 담당)
+- 반도체 클린룸 환경 모니터링 시스템 (2025, 4인 팀, 학술제 우수작품상)
